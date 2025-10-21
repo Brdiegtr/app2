@@ -1,0 +1,9 @@
+<resources>
+    <!-- Nombre de la app -->
+    <string name="app_name">MiTienda</string>
+
+    <!-- Textos de botones y mensajes -->
+    <string name="btn_refresh">Actualizar Productos</string>
+    <string name="loading_error">Error al cargar productos</string>
+    <string name="connection_error">Fallo en la conexión</string>
+</resources>

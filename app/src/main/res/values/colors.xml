@@ -1,0 +1,11 @@
+<resources>
+    <!-- Colores principales -->
+    <color name="primaryColor">#FF5722</color> <!-- Naranja -->
+    <color name="primaryDarkColor">#E64A19</color>
+    <color name="accentColor">#FFC107</color> <!-- Amarillo -->
+
+    <!-- Colores de fondo y texto -->
+    <color name="background">#FFFFFF</color>
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+</resources>
